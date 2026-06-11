@@ -1,0 +1,7 @@
+# Dependencies (الاعتمادات)
+node_modules/
+
+# Environment variables (المتغيرات البيئية)
+.env
+
+

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تأكيد الحساب - مسابقة ACS</title>
+    <style>
+      /* إعادة تعيين الأنماط لمتصفحات البريد */
+      body,
+      table,
+      td,
+      a {
+        text-decoration: none;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      table,
+      td {
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+      img {
+        -ms-interpolation-mode: bicubic;
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+      }
+
+      /* الأنماط المخصصة */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f6f8;
+        margin: 0;
+        padding: 0;
+        width: 100% !important;
+        direction: rtl;
+        text-align: right;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      }
+      .header {
+        background-color: #1e3a8a; /* لون هوية مسابقة ACS الأزرق الداكن */
+        padding: 30px;
+        text-align: center;
+        color: #ffffff;
+      }
+      .header h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+      .content {
+        padding: 40px 30px;
+        color: #333333;
+        line-height: 1.8;
+      }
+      .content p {
+        margin: 0 0 20px 0;
+        font-size: 16px;
+      }
+      .button-container {
+        text-align: center;
+        margin: 30px 0;
+      }
+      .verify-button {
+        background-color: #2563eb; /* لون الزر */
+        color: #ffffff !important;
+        padding: 14px 35px;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 6px;
+        font-size: 16px;
+        display: inline-block;
+        transition: background-color 0.3s ease;
+        box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+      }
+      .otp-fallback {
+        background-color: #f8fafc;
+        border-radius: 6px;
+        padding: 15px;
+        text-align: center;
+        margin: 25px 0;
+        border: 1px dashed #cbd5e1;
+      }
+      .otp-code {
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: 6px;
+        color: #1e293b;
+        margin: 0;
+        direction: ltr; /* لعرض الأرقام بشكل صحيح من اليسار لليمين */
+        display: inline-block;
+      }
+      .footer {
+        background-color: #f9fafb;
+        padding: 25px;
+        text-align: center;
+        font-size: 13px;
+        color: #6b7280;
+        border-top: 1px solid #e5e7eb;
+      }
+    </style>
+  </head>
+  <body>
+    <table
+      width="100%"
+      border="0"
+      cellspacing="0"
+      cellpadding="0"
+      bgcolor="#f4f6f8"
+    >
+      <tr>
+        <td style="padding: 40px 10px" align="center">
+          <!-- حاوية البريد الإلكتروني -->
+          <table
+            class="email-container"
+            width="100%"
+            border="0"
+            cellspacing="0"
+            cellpadding="0"
+          >
+            <!-- الهيدر / الشعار -->
+            <tr>
+              <td class="header">
+                <h1>مسابقة ACS</h1>
+              </td>
+            </tr>
+
+            <!-- محتوى الرسالة -->
+            <tr>
+              <td class="content">
+                <p>مرحباً بك،</p>
+                <p>
+                  شكرًا لتسجيلك في <strong>مسابقة ACS</strong>. يرجى الضغط على
+                  الزر أدناه لتأكيد حسابك وإكمال عملية التحقق بنجاح:
+                </p>
+
+                <!-- زر التفعيل -->
+                <table
+                  class="button-container"
+                  width="100%"
+                  border="0"
+                  cellspacing="0"
+                  cellpadding="0"
+                >
+                  <tr>
+                    <td align="center">
+                      <!-- قم باستبدال الرابط أدناه ديناميكياً من البرمجة الخاصة بك -->
+                      <a
+                        href="https://yourdomain.com/verify?otp=123456"
+                        target="_blank"
+                        class="verify-button"
+                        >تأكيد الحساب والانضمام</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+
+                <p>
+                  إذا لم يعمل الزر معك، يمكنك نسخ رمز التحقق (OTP) التالي
+                  وإدخاله يدوياً في صفحة التسجيل:
+                </p>
+
+                <!-- الرمز الاحتياطي -->
+                <div class="otp-fallback">
+                  <p class="otp-code">123456</p>
+                </div>
+
+                <p style="font-size: 14px; color: #ef4444; font-weight: 500">
+                  ملاحظة: هذا الرمز والفيلم صالحان لمدة 10 دقائق فقط لدواعي
+                  الأمان. إذا لم تقم بطلب هذا الرمز، يرجى تجاهل هذا البريد
+                  الإلكتروني.
+                </p>
+
+                <hr
+                  style="
+                    border: 0;
+                    border-top: 1px solid #e5e7eb;
+                    margin: 25px 0;
+                  "
+                />
+                <p style="font-size: 14px; color: #4b5563; margin-bottom: 0">
+                  بالتوفيق لك في المسابقة،<br /><strong
+                    >فريق تنظيم مسابقة ACS</strong
+                  >
+                </p>
+              </td>
+            </tr>
+
+            <!-- الفوتر / التذييل -->
+            <tr>
+              <td class="footer">
+                <p>جميع الحقوق محفوظة &copy; 2026 مسابقة ACS.</p>
+                <p>
+                  لقد استلمت هذا البريد الإلكتروني لأنك قمت بالتسجيل في منصتنا.
+                </p>
+              </td>
+            </tr>
+          </table>
+          <!-- نهاية الحاوية -->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
