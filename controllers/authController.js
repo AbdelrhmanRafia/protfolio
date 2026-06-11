@@ -177,12 +177,12 @@ exports.autoCreateOtp = async (req, res, next) => {
   try {
     const resetUrl = `http://localhost:3000/api/v1/participants/auto-accept/confirm/${otp}`;
     await new Email(user, otp, resetUrl).sendOtp();
-    res.status(200).json({
+    return res.status(200).json({
       status: "success",
       message: "OTP sent successfully",
     });
   } catch (error) {
-    res.status(400).json({
+    return res.status(400).json({
       status: "fail",
       message: error.message,
     });
@@ -201,6 +201,7 @@ exports.confirmAutoAccept = catchAsync(async (req, res, next) => {
       ),
     );
   }
+
   const hashedOTP = user.otp;
   const expiryTimestamp = user.otpExpires;
   const secretKey = process.env.OTP_SECRET;
